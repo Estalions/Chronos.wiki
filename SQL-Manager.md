@@ -2,7 +2,9 @@
 In the **Manager** folder, and separated by group of data they managed.
 
 # How to retrieve data from Database
-You must create a class that inherits from ``DatabaseManager<T>`` by replacing the ``T`` by the class, then override the method Initialize and add a ``Initilization`` attribute over it through the parameters you must pass the when it will be executed because you can choose the order of the execution of the initilization methods.
+You must create a class that inherits from ``DatabaseManager<T>`` by replacing the ``T`` by the class, then override the method Initialize and add a ``Initilization`` attribute over it through the parameters you should pass the ``InitializationPass`` value when it will be executed because you can choose the order of the execution of the initilization methods.
+
+
 
 I store usually the datas from the database on a dictionary.
 

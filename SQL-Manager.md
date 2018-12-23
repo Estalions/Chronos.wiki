@@ -39,3 +39,9 @@ public class BreedManager : DatabaseManager<BreedManager>
     }
 }
 ```
+
+## How to call SQL Manager
+
+To have an access to the methods contained in the class call the singleton like this
+``Singleton<T>.Instance.GetMethod()``
+where ``T`` is the manager class and ``GetMethod`` is the method that you want to call
